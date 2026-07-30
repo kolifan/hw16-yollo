@@ -1,0 +1,7 @@
+path: E:/PycharmProjects/My_Projects/hw16-yolo/dataset
+train: images/train
+val: images/val
+
+names:
+  0: circle
+  1: square

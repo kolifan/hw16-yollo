@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+best.pt
+prediction_result.jpg
+test_images/
+
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+runs/
+yolov8n.pt
+yolo11n.pt
